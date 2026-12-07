@@ -1,0 +1,20 @@
+{
+    "name": "KinematicCharacterControllerEditor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:62b174b1de908db4cb0d4c1daeccc373"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "UNITY_2021_3_OR_NEWER"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
