@@ -1,0 +1,16 @@
+{
+    "name": "KCC_Example",
+    "rootNamespace": "",
+    "references": [
+        "GUID:62b174b1de908db4cb0d4c1daeccc373"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

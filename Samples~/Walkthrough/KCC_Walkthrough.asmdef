@@ -1,0 +1,17 @@
+{
+    "name": "KCC_Walkthrough",
+    "rootNamespace": "",
+    "references": [
+        "GUID:62b174b1de908db4cb0d4c1daeccc373",
+        "GUID:3efa0b9a7a2c8ea45badf6455e3cd18c"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
