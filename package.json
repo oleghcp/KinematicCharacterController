@@ -10,5 +10,11 @@
     "author": {
         "name": "Philippe St-Amand",
         "email": "store.pstamand@gmail.com"
-    }
+    },
+    "samples": [
+        {
+            "displayName": "Documentation and Examples",
+            "path": "Samples~"
+        }
+    ]
 }
